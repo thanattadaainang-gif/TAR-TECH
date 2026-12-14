@@ -1,0 +1,6 @@
+{
+  "name": "TARTECH",
+  "description": "วิศวกรรมซอฟต์แวร์ สถาปัตยกรรมคลาวด์ และระบบอัตโนมัติครบวงจรสำหรับองค์กร",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
